@@ -90,6 +90,27 @@ h1{margin:0;font-size:clamp(30px,4.2vw,54px);line-height:1;letter-spacing:-.03em
 .notice p{margin:0 0 16px;font-size:15.5px;line-height:1.55;color:#3d342d}
 .notice p b{color:var(--ink);font-weight:600}
 
+.price{background:#EFEADF;border-top:1px solid var(--line)}
+.price .wrap{padding-block:60px 64px}
+.price h2{margin:8px 0 0;font-size:clamp(28px,4vw,48px);letter-spacing:-.03em;text-transform:uppercase;font-weight:600;line-height:1}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px;align-items:stretch;max-width:900px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px 22px;display:flex;flex-direction:column}
+.plan.best{background:var(--brown);border-color:var(--brown);color:var(--off)}
+.pk{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.plan.best .pk{color:#D9D1C2}
+.plan h3{margin:8px 0 0;font-size:22px;letter-spacing:-.02em;font-weight:600;line-height:1.15}
+.amt{margin:16px 0 14px;font-size:46px;line-height:1;letter-spacing:-.04em;font-weight:600;font-variant-numeric:tabular-nums}
+.amt span{font-size:16px;letter-spacing:0;font-weight:500;color:var(--mute);margin-left:6px}
+.amt .cur{font-size:15px;font-weight:600;letter-spacing:.08em;color:inherit;opacity:.75}
+.plan.best .amt span{color:#D9D1C2}
+.plan p{margin:0 0 16px;font-size:15px;line-height:1.55;color:#3d342d}
+.plan.best p{color:#E6DFD2}
+.plan ul{list-style:none;margin:auto 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:14px;line-height:1.5;color:var(--ink)}
+.plan.best ul{border-top-color:#5A4A3E;color:var(--off)}
+.plan li{padding:3px 0 3px 18px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-radius:50%;background:var(--brown)}
+.plan.best li::before{background:var(--off)}
+.terms{margin:22px 0 0;max-width:78ch;font-size:14.5px;line-height:1.6;color:var(--mute)}
 .close .wrap{padding-block:56px 64px}
 .close h3{margin:0 0 12px;font-size:clamp(28px,4vw,48px);letter-spacing:-.03em;text-transform:uppercase;font-weight:600;color:var(--off)}
 .close p{margin:0 0 14px;font-size:17px;line-height:1.6;color:#E6DFD2;max-width:60ch}
@@ -98,6 +119,7 @@ h1{margin:0;font-size:clamp(30px,4.2vw,54px);line-height:1;letter-spacing:-.03em
 .close a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 @media (max-width:980px){
+  .plans{grid-template-columns:1fr;max-width:520px}
   .whys{grid-template-columns:1fr}
   .grid{grid-template-columns:1fr;max-width:440px;margin:0 auto;gap:44px}
   .card>p,.inbox{min-height:0}
@@ -128,7 +150,7 @@ h1{margin:0;font-size:clamp(30px,4.2vw,54px);line-height:1;letter-spacing:-.03em
 <section class="band intro"><div class="wrap">
 <h1>Three emails for MADE Med Spa.</h1>
 <p>You asked for three emails, so here they are, built from your own photos, words and booking pages. Scroll inside each phone and tap anything: every button opens your real booking, shop and gift card pages. Underneath are the five flows these emails would sit inside, and why each one matters.</p>
-<div class="jump"><a href="#emails">The three emails</a><a href="#flows">The flows</a><a href="#need">What I need from you</a></div>
+<div class="jump"><a href="#emails">The three emails</a><a href="#flows">The flows</a><a href="#need">What I need from you</a><a href="#price">What it costs</a></div>
 </div></section>
 
 <section class="emails" id="emails"><div class="wrap"><div class="grid">
@@ -654,6 +676,29 @@ h1{margin:0;font-size:clamp(30px,4.2vw,54px);line-height:1;letter-spacing:-.03em
 <p><b>Facial balancing, Tier 1</b> is $3,500 on your website and $3,800 on your booking page. The emails use the booking page price, because that’s what the button opens.</p>
 <p><b>In your gift card builder,</b> the design that’s selected first is still named MADE Black Friday. Worth changing before December buyers arrive.</p>
 </div>
+</div></section>
+
+<section class="price" id="price"><div class="wrap">
+<div class="k">The first question</div>
+<h2>What it costs.</h2>
+<p class="lede">Two parts: setting up the flows once, and the regular emails each month. All prices are in US dollars.</p>
+<div class="plans">
+<div class="plan best">
+  <div class="pk">Once</div>
+  <h3>Flow setup</h3>
+  <div class="amt">$1,500<span class="cur">USD</span></div>
+  <p>All five flows: the emails written and designed with you, the triggers set up in your booking system, and every flow tested end to end before it’s switched on.</p>
+  <ul><li>Five flows, fourteen emails</li><li>Triggers set up and tested</li><li>Or one flow at a time, $350 USD each</li></ul>
+</div>
+<div class="plan">
+  <div class="pk">Each month</div>
+  <h3>Regular emails</h3>
+  <div class="amt">$750<span class="cur">USD</span><span> a month</span></div>
+  <p>Four campaigns a month, written, designed, built and sent. Your first month is the three emails above, finished with your changes, plus one more. Each month ends with a report built from Pabau.</p>
+  <ul><li>Four campaigns a month</li><li>Flows kept current as your menu changes</li><li>Month to month</li></ul>
+</div>
+</div>
+<p class="terms">Flow setup is half to start and the balance when the flows are live. Your email platform’s own fees aren’t included. Flows are priced one by one because which of them can run depends on what Pabau can pass across, and you only pay for the ones we build.</p>
 </div></section>
 
 <section class="band close"><div class="wrap">
